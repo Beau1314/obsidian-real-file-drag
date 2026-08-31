@@ -1,0 +1,9 @@
+{
+  "id": "real-file-drag",
+  "name": "Real File Drag",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Hold a modifier key and drag files out of Obsidian as real OS-level files — drop them into browsers, canvas tools, or any app, exactly like dragging from the system file explorer.",
+  "author": "Kimi",
+  "isDesktopOnly": true
+}
